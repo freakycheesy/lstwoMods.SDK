@@ -9,12 +9,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -938591607, guid: d83d3535109ff1348b4ffed9042a9cb0, type: 3}
+  m_Script: {fileID: 1137863296, guid: d83d3535109ff1348b4ffed9042a9cb0, type: 3}
   m_Name: SampleCustomItem
   m_EditorClassIdentifier: 
   itemName: Sample
-  itemDescription: Sample
-  itemSprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  itemDescription: Custom Items Sample
+  itemSprite: {fileID: 21300000, guid: 66ebe0fab8a645340971d171b43358ed, type: 3}
   spawnAtPos: 0
   customSpawnPos: {x: 0, y: 0, z: 0}
   prefab: {fileID: 1651148650479551379, guid: 1b9340c805c3338459d49e73855f8dbc, type: 3}

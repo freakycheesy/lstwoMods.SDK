@@ -62,10 +62,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1651148650479551379}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 49969203, guid: d83d3535109ff1348b4ffed9042a9cb0, type: 3}
+  m_Script: {fileID: 462073286, guid: d83d3535109ff1348b4ffed9042a9cb0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  assetID: ffdd8189-7117-4b52-a4fe-07609b2b164d
+  assetID: 
   subBehavioursBaked: []
 --- !u!54 &5457732905431747754
 Rigidbody:

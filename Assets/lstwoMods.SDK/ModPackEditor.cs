@@ -50,6 +50,11 @@ namespace lstwoMods.SDK
             { 
                 string source = Path.Combine(scriptAssembliesFolder, assembly);
                 string target = Path.Combine(modPackFolder, assembly);
+                if(!File.Exists(source))
+                {
+                    Debug.LogWarning($"Assembly {assembly} not found in {scriptAssembliesFolder}. Skipping.");
+                    continue;
+                }
                 if (File.Exists(target)) File.Replace(source, target, target + ".bak");
                 else File.Copy(source, target);
             }
