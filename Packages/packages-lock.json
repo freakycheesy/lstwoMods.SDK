@@ -1,14 +1,5 @@
 {
   "dependencies": {
-    "com.passivepicasso.thunderkit": {
-      "version": "https://github.com/PassivePicasso/ThunderKit.git",
-      "depth": 0,
-      "source": "git",
-      "dependencies": {
-        "com.unity.scriptablebuildpipeline": "1.16.1"
-      },
-      "hash": "51b0bcf6c8345c49c7490691e8c0ab2e16f99b60"
-    },
     "com.unity.addressables": {
       "version": "1.22.3",
       "depth": 0,
