@@ -839,7 +839,20 @@ PlayerSettings:
   webGLMemoryGeometricGrowthStep: 0.2
   webGLMemoryGeometricGrowthCap: 96
   webGLPowerPreference: 2
-  scriptingDefineSymbols: {}
+  scriptingDefineSymbols:
+    Android: WOBBLYLIFE
+    EmbeddedLinux: WOBBLYLIFE
+    GameCoreXboxOne: WOBBLYLIFE
+    Nintendo Switch: WOBBLYLIFE
+    PS4: WOBBLYLIFE
+    PS5: WOBBLYLIFE
+    QNX: WOBBLYLIFE
+    Stadia: WOBBLYLIFE
+    Standalone: WOBBLYLIFE
+    VisionOS: WOBBLYLIFE
+    WebGL: WOBBLYLIFE
+    XboxOne: WOBBLYLIFE
+    tvOS: WOBBLYLIFE
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend: {}

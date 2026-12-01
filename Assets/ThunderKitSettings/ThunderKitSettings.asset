@@ -16,7 +16,7 @@ MonoBehaviour:
   ShowOnStartup: 1
   GameExecutable: Wobbly Life.exe
   GamePath: C:\Program Files (x86)\Steam\steamapps\common\Wobbly Life
-  Is64Bit: 0
+  Is64Bit: 1
   DateTimeFormat: HH:mm:ss:fff
   CreatedDateFormat: MMM/dd HH:mm:ss
   ShowLogWindow: 1

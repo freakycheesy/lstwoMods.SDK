@@ -101,7 +101,7 @@ MonoBehaviour:
   - {fileID: -7610574092107406206}
   - {fileID: -7057699861889659132}
   - {fileID: 133838381755886957}
-  configurationIndex: -1
+  configurationIndex: 10
   totalImportExtensionCount: 10
 --- !u!114 &133838381755886957
 MonoBehaviour:
