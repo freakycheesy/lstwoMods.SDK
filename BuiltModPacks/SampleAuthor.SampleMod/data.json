@@ -1,0 +1,10 @@
+{
+    "name": "SampleMod",
+    "author": "SampleAuthor",
+    "assetPaths": [
+        "sample"
+    ],
+    "assemblyPaths": [
+        "SampleMod.dll"
+    ]
+}
