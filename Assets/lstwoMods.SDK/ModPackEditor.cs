@@ -24,7 +24,7 @@ namespace lstwoMods.SDK
         {
             // Basic Info
             var serialized = target.Serialize();
-            string dataJson = serialized.ToJson();
+            string dataJson = JsonUtility.ToJson(serialized, true);
 
             // Building Logic
             string projectRoot = Path.GetDirectoryName(Application.dataPath);
@@ -42,13 +42,16 @@ namespace lstwoMods.SDK
             EditorUtility.RevealInFinder(modPackFolder);
         }
 
-        private static void BuildAssemblies(string projectRoot, string modPackFolder, ModPackSerialized serialized)
+        private static void BuildAssemblies(string projectRoot, string modPackFolder, CustomItems.CustomItemPackData serialized)
         {
             if (serialized.assemblyPaths.Length < 1) return;
             string scriptAssembliesFolder = Path.Combine(projectRoot, "Library", "ScriptAssemblies");
             foreach(string assembly in serialized.assemblyPaths)
-            {
-                File.Copy(Path.Combine(scriptAssembliesFolder, assembly), Path.Combine(modPackFolder, assembly));
+            { 
+                string source = Path.Combine(scriptAssembliesFolder, assembly);
+                string target = Path.Combine(modPackFolder, assembly);
+                if (File.Exists(target)) File.Replace(source, target, target + ".bak");
+                else File.Copy(source, target);
             }
         }
 

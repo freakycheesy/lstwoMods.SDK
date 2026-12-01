@@ -1,56 +1,26 @@
 ManifestFileVersion: 0
-CRC: 1091677994
+CRC: 2787000216
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 6b83cae371f5ae96ad6f02cc1629a083
+    Hash: 86b11d676261165c692637d85d0ece4c
   TypeTreeHash:
     serializedVersion: 2
-    Hash: 2101129edc703407206cc96bdac96207
+    Hash: 4bd787ea7d2fca9f0a79afe98037b422
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 6b83cae371f5ae96ad6f02cc1629a083
+    Hash: 86b11d676261165c692637d85d0ece4c
 HashAppended: 0
 ClassTypes:
-- Class: 1
-  Script: {instanceID: 0}
-- Class: 4
-  Script: {instanceID: 0}
-- Class: 21
-  Script: {instanceID: 0}
-- Class: 23
-  Script: {instanceID: 0}
 - Class: 28
   Script: {instanceID: 0}
-- Class: 33
-  Script: {instanceID: 0}
-- Class: 43
-  Script: {instanceID: 0}
-- Class: 48
-  Script: {instanceID: 0}
-- Class: 54
-  Script: {instanceID: 0}
-- Class: 114
-  Script: {fileID: 1054173269, guid: 5120d76301e969c0f8aa1b32aa0c43bb, type: 3}
-- Class: 114
-  Script: {fileID: 635915675, guid: 5120d76301e969c0f8aa1b32aa0c43bb, type: 3}
-- Class: 114
-  Script: {fileID: 49969203, guid: d83d3535109ff1348b4ffed9042a9cb0, type: 3}
-- Class: 114
-  Script: {fileID: 11500000, guid: 88d4c09b0b0da0d45acf833a81e8ca8a, type: 3}
 - Class: 114
   Script: {fileID: -938591607, guid: d83d3535109ff1348b4ffed9042a9cb0, type: 3}
 - Class: 115
   Script: {instanceID: 0}
-- Class: 135
-  Script: {instanceID: 0}
 - Class: 213
   Script: {instanceID: 0}
-SerializeReferenceClassIdentifiers:
-- AssemblyName: Game
-  ClassName: TransformSettings
-- AssemblyName: Game
-  ClassName: TransformSyncSetting
+SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/lstwoMods.ModPacks/Sample/SampleCustomItem.asset
 Dependencies: []
