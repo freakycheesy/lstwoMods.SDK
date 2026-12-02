@@ -1,0 +1,18 @@
+{
+    "name": "lstwoMods.SDK.Editor",
+    "rootNamespace": "lstwoMods.SDK.Editor",
+    "references": [
+        "GUID:90accd846e4d7344d88e147c1ca77e58"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

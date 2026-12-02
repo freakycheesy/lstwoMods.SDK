@@ -1,9 +1,10 @@
 using System;
+using UnityEngine.Serialization;
 
 namespace lstwoMods.SDK
 {
     [Serializable]
-    public struct lstwoModsAssetBundle
+    public struct AssetBundle
     {
         public string assetBundleName;
 

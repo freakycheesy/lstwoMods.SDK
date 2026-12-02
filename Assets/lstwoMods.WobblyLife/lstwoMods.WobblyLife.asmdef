@@ -1,0 +1,20 @@
+{
+    "name": "lstwoMods.WobblyLife",
+    "rootNamespace": "",
+    "references": [
+        "GUID:90accd846e4d7344d88e147c1ca77e58"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "HawkNetworking.dll",
+        "CustomItems.dll",
+        "Game.dll"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

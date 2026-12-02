@@ -65,7 +65,7 @@ MonoBehaviour:
   m_Script: {fileID: 462073286, guid: d83d3535109ff1348b4ffed9042a9cb0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  assetID: 
+  assetID: 8c7c4f65a5402a54c88f2b1a86526ff8
   subBehavioursBaked: []
 --- !u!54 &5457732905431747754
 Rigidbody:

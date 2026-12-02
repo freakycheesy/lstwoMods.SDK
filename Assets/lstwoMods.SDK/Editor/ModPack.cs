@@ -2,14 +2,14 @@ using System.Linq;
 using UnityEditorInternal;
 using UnityEngine;
 
-namespace lstwoMods.SDK
+namespace lstwoMods.SDK.EditorInternal
 {
     [CreateAssetMenu(fileName = "New Mod Pack", menuName = "lstwoMods/Create New Mod Pack")]
     public class ModPack : ScriptableObject
     {
         public new string name;
         public string author;
-        public lstwoModsAssetBundle[] assetBundles;
+        public AssetBundle[] assetBundles;
         public AssemblyDefinitionAsset[] assemblies;
 
         public CustomItems.CustomItemPackData Serialize()

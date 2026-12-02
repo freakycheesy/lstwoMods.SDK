@@ -2,9 +2,7 @@
     "name": "lstwoMods.SDK",
     "rootNamespace": "lstwoMods.SDK",
     "references": [],
-    "includePlatforms": [
-        "Editor"
-    ],
+    "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
     "overrideReferences": false,

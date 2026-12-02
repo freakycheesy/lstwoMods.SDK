@@ -1,14 +1,13 @@
-using System;
 using System.Collections.Generic;
 using System.IO;
-using System.Linq;
 using UnityEditor;
+using UnityEditor.Compilation;
 using UnityEngine;
 
-namespace lstwoMods.SDK
+namespace lstwoMods.SDK.EditorInternal
 {
     [CustomEditor(typeof(ModPack))]
-    public class ModPackEditor : Editor
+    public class ModPackEditor : UnityEditor.Editor
     {
         public override void OnInspectorGUI()
         {
@@ -45,6 +44,7 @@ namespace lstwoMods.SDK
         private static void BuildAssemblies(string projectRoot, string modPackFolder, CustomItems.CustomItemPackData serialized)
         {
             if (serialized.assemblyPaths.Length < 1) return;
+            CompilationPipeline.RequestScriptCompilation(RequestScriptCompilationOptions.CleanBuildCache);
             string scriptAssembliesFolder = Path.Combine(projectRoot, "Library", "ScriptAssemblies");
             foreach(string assembly in serialized.assemblyPaths)
             { 
