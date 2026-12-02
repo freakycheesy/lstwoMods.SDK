@@ -41,7 +41,7 @@ namespace lstwoMods.SDK.EditorInternal
             EditorUtility.RevealInFinder(modPackFolder);
         }
 
-        private static void BuildAssemblies(string projectRoot, string modPackFolder, CustomItems.CustomItemPackData serialized)
+        private static void BuildAssemblies(string projectRoot, string modPackFolder, ModPackDataJson serialized)
         {
             if (serialized.assemblyPaths.Length < 1) return;
             CompilationPipeline.RequestScriptCompilation(RequestScriptCompilationOptions.CleanBuildCache);

@@ -12,9 +12,9 @@ namespace lstwoMods.SDK.EditorInternal
         public AssetBundle[] assetBundles;
         public AssemblyDefinitionAsset[] assemblies;
 
-        public CustomItems.CustomItemPackData Serialize()
+        public ModPackDataJson Serialize()
         {
-            var serialized = new CustomItems.CustomItemPackData
+            var serialized = new ModPackDataJson
             {
                 name = name,
                 author = author,
