@@ -1,22 +1,29 @@
 # lstwoMods SDK
 
-This sdk simply builds AssetBundles and Assembly Definitions into a folder with a json containing the author and name of package and it can be used to be loaded in your unity games with AssetBundle.Load and Assembly.Load
+This sdk simply builds <b>AssetBundles</b> and <b>Assembly Definitions</b> into a folder with a json containing the author and name of package and it can be used to be loaded in your unity games with ``AssetBundle.Load`` and ``Assembly.Load``
 
-This sdk is made for Unity 2022 but it should work in previous versions too!
+This sdk is made for <b>Unity 2022</b> but it should work in previous versions too!
 
 # Getting Started (Core)
 
-- Go to the [Releases](https://github.com/freakycheesy/lstwoMods.SDK/releases/) tab and download the latest version of the ``lstwoMods.SDK`` Unity Package
+- Go to the [Releases](https://github.com/freakycheesy/lstwoMods.SDK/releases/) tab and <b>download</b> the <b>latest version</b> of the ``lstwoMods.SDK`` <b>Unity Package</b>
 ### Finally
-- Then import it into the Unity Editor, then you can get started with the lstwoMods.SDK!
+- Then <b>import it</b> into the <b>Unity Editor</b>, then you can get started with the <b>lstwoMods.SDK</b>!
 
 # Getting Started (Wobbly Life)
 
-- Make sure you have Unity 2022 installed and a project in unity 2022 that has Unity Addressables installed from the Package Manager
+- Make sure you have <b>Unity 2022</b> installed and a project in <b>unity 2022</b> that has <b>Unity Addressables</b> installed from the <b>Package Manager</b>
  
 ### There are 2 ways to load wobbly life's gamelibs to unity
 
-- For Beginners: in the Package Manager, add from git url ``https://github.com/freakycheesy/lstwoMods.SDK.git?path=/Packages/Wobbly%20Life``
-- Recommended: in the Package Manager, add from git url ``https://github.com/PassivePicasso/ThunderKit.git#9.6.0`` then in ``Tools/ThunderKit/Settings`` go to ``ThunderKit Settings`` and click import and select WobblyLife.exe from your Wobbly Life installation folder from Steam
+- <b>For Beginners:</b> in the <b>Package Manager</b>, <b>add from git url</b>
+```
+https://github.com/freakycheesy/lstwoMods.SDK.git?path=/Packages/Wobbly%20Life
+```
+- <b>Recommended:</b> in the <b>Package Manager</b>, <b>add from git url</b>
+```
+https://github.com/PassivePicasso/ThunderKit.git#9.6.0
+```
+ then in ``Tools/ThunderKit/Settings`` go to ``ThunderKit Settings`` and click <b>import</b> and select ``WobblyLife.exe`` from your <b>Wobbly Life installation folder</b> from <b>Steam</b>
 ### Finally 
-- Then install the latest ``lstwoMods.SDK for Wobbly Life`` Unity Package and you can get started with the lstwoMods.SDK and Wobbly Life!
+- Then <b>install</b> the latest ``lstwoMods.SDK for Wobbly Life`` <b>Unity Package</b> and you can get started with the <b>lstwoMods.SDK</b> and <b>Wobbly Life</b>!
