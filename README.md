@@ -4,6 +4,12 @@ This sdk simply builds <b>AssetBundles</b> and <b>Assembly Definitions</b> into 
 
 This sdk is made for <b>Unity 2022</b> but it should work in previous versions too!
 
+You need [Git](https://git-scm.com/) installed too on your compooper!
+
+# Getting Started (Easiest Method)
+
+- Clone the project on to your PC using Git or Downloading the Code
+
 # Getting Started (Core)
 
 - Go to the [Releases](https://github.com/freakycheesy/lstwoMods.SDK/releases/) tab and <b>download</b> the <b>latest version</b> of the ``lstwoMods.SDK`` <b>Unity Package</b>
